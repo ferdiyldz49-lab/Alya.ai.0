@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -44,18 +45,33 @@
       <div id="messages" class="messages"></div>
 
       <div class="input-area">
-  <button class="attach-button" type="button">+</button>
 
-  <input
-    type="text"
-    id="userInput"
-    placeholder="ALYA'ya bir şey sor..."
-    autocomplete="off"
-  >
+        <button class="attach-button" id="attachButton" type="button">+</button>
 
-  <button id="sendButton" type="button" aria-label="Gönder">
-    ↗
-  </button>
+        <input type="file" id="fileInput" hidden
+          accept="image/*,.pdf,.txt,.doc,.docx">
+
+        <input type="file" id="cameraInput" hidden
+          accept="image/*" capture="environment">
+
+        <button class="tool-button" id="cameraButton" type="button">
+          📷
+        </button>
+
+        <textarea
+          id="userInput"
+          placeholder="ALYA'ya bir şey sor..."
+          rows="1"
+        ></textarea>
+
+        <button class="tool-button" id="voiceButton" type="button">
+          🎙
+        </button>
+
+        <button id="sendButton" type="button" aria-label="Gönder">
+          ↗
+        </button>
+
       </div>
     </section>
   </main>
