@@ -540,3 +540,263 @@ footer {
         font-size: 8px;
     }
 }
+/* ALYA - NEW CHAT COMPOSER */
+
+.input-area {
+    width: 100%;
+    max-width: 760px;
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    margin: 25px auto;
+    background: linear-gradient(145deg, #19283d, #0d1728);
+    border: 1px solid rgba(90, 175, 255, 0.4);
+    border-radius: 27px;
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(22, 140, 255, 0.12);
+    transition: 0.25s ease;
+}
+
+.input-area:focus-within {
+    border-color: #168cff;
+    box-shadow:
+        0 0 0 3px rgba(22, 140, 255, 0.1),
+        0 0 30px rgba(22, 140, 255, 0.2);
+}
+
+#userInput {
+    flex: 1;
+    min-width: 0;
+    min-height: 46px;
+    max-height: 130px;
+    padding: 12px 5px;
+    resize: none;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#userInput::placeholder {
+    color: #9aabc0;
+}
+
+.attach-button,
+.tool-button {
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(125, 190, 255, 0.2);
+    border-radius: 50%;
+    background: #243750;
+    color: #d7edff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.attach-button {
+    font-size: 27px;
+    font-weight: 300;
+}
+
+.tool-button {
+    font-size: 19px;
+}
+
+.attach-button:hover,
+.tool-button:hover {
+    background: #315477;
+    box-shadow: 0 0 15px #168cff55;
+}
+
+#sendButton {
+    flex-shrink: 0;
+    width: 47px;
+    height: 47px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #65caff;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #39baff, #0871e8);
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 18px #168cff88;
+    transition: 0.2s ease;
+}
+
+#sendButton:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 28px #168cff;
+}
+
+#sendButton:active {
+    transform: scale(0.92);
+}
+
+#sendButton:disabled {
+    opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+    .input-area {
+        gap: 7px;
+        min-height: 68px;
+        padding: 9px;
+        border-radius: 23px;
+    }
+
+    .attach-button,
+    .tool-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    #sendButton {
+        width: 42px;
+        height: 42px;
+    }
+
+    #userInput {
+        font-size: 15px;
+    }
+}
+/* ALYA - NEW CHAT COMPOSER */
+
+.input-area {
+    width: 100%;
+    max-width: 760px;
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    margin: 25px auto;
+    background: linear-gradient(145deg, #19283d, #0d1728);
+    border: 1px solid rgba(90, 175, 255, 0.4);
+    border-radius: 27px;
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(22, 140, 255, 0.12);
+    transition: 0.25s ease;
+}
+
+.input-area:focus-within {
+    border-color: #168cff;
+    box-shadow:
+        0 0 0 3px rgba(22, 140, 255, 0.1),
+        0 0 30px rgba(22, 140, 255, 0.2);
+}
+
+#userInput {
+    flex: 1;
+    min-width: 0;
+    min-height: 46px;
+    max-height: 130px;
+    padding: 12px 5px;
+    resize: none;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#userInput::placeholder {
+    color: #9aabc0;
+}
+
+.attach-button,
+.tool-button {
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(125, 190, 255, 0.2);
+    border-radius: 50%;
+    background: #243750;
+    color: #d7edff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.attach-button {
+    font-size: 27px;
+    font-weight: 300;
+}
+
+.tool-button {
+    font-size: 19px;
+}
+
+.attach-button:hover,
+.tool-button:hover {
+    background: #315477;
+    box-shadow: 0 0 15px #168cff55;
+}
+
+#sendButton {
+    flex-shrink: 0;
+    width: 47px;
+    height: 47px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #65caff;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #39baff, #0871e8);
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 18px #168cff88;
+    transition: 0.2s ease;
+}
+
+#sendButton:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 28px #168cff;
+}
+
+#sendButton:active {
+    transform: scale(0.92);
+}
+
+#sendButton:disabled {
+    opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+    .input-area {
+        gap: 7px;
+        min-height: 68px;
+        padding: 9px;
+        border-radius: 23px;
+    }
+
+    .attach-button,
+    .tool-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    #sendButton {
+        width: 42px;
+        height: 42px;
+    }
+
+    #userInput {
+        font-size: 15px;
+    }
+}
