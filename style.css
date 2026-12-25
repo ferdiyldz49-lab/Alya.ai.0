@@ -130,3 +130,68 @@ main {
 }
 
 .eye {
+/* ALYA NEW CHAT INPUT */
+
+.input-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 760px;
+    margin: 25px auto;
+    padding: 12px 14px;
+    background: #101827;
+    border: 1px solid rgba(70, 150, 255, 0.25);
+    border-radius: 28px;
+    box-shadow: 0 0 25px rgba(0, 110, 255, 0.08);
+}
+
+#userInput {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 8px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+#userInput::placeholder {
+    color: #8290a5;
+}
+
+.attach-button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #1c2a3e;
+    color: #a9cfff;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+#sendButton {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #168cff, #0755d9);
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgba(0, 120, 255, 0.35);
+    transition: 0.2s ease;
+}
+
+#sendButton:active {
+    transform: scale(0.90);
+}
+
+#sendButton:disabled {
+    opacity: 0.5;
+}w
