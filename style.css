@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #00aaff;
+  --light-blue: #65d9ff;
+  --background: #050914;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 42%, #10213b 0%, #080f20 38%, #030711 80%);
+  color: #eaf7ff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.topbar {
+  height: 65px;
+  padding: 0 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #15304b;
+  background: rgba(3, 9, 20, 0.75);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.brand small {
+  color: var(--blue);
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--blue);
+  border-radius: 9px;
+  color: var(--light-blue);
+  box-shadow: 0 0 15px #008cff55;
+}
+
+.status {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #7f9eb9;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00e6a0;
+  box-shadow: 0 0 9px #00e6a0;
+  margin-right: 5px;
+}
+
+main {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 20px;
+}
+
+.assistant {
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.orb-container {
+  position: relative;
+  width: 230px;
+  height: 230px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+}
+
+.orb {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 35% 25%, #b5f4ff 0%, #2999e8 13%, #07518f 35%, #06162d 70%, #020713 100%);
+  border: 1px solid #58d8ff;
+  box-shadow:
+    0 0 20px #009dff,
+    0 0 55px #0077ff77,
+    inset 0 0 30px #6de7ff66;
+  animation: breathe 4s ease-in-out infinite;
+}
+
+.orb-shine {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1px solid #a2efff55;
+  box-shadow: inset 0 0 20px #4acbff44;
+}
+
+.face {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  z-index: 2;
+}
+
+.eye {
