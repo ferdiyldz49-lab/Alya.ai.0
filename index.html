@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <title>ALYA AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">A</span>
+      <span>ALYA <small>AI</small></span>
+    </div>
+    <div class="status">
+      <span class="status-dot"></span>
+      SYSTEM ONLINE
+    </div>
+  </header>
+
+  <main>
+    <section class="assistant">
+      <div class="orb-container">
+        <div class="orb-ring ring-one"></div>
+        <div class="orb-ring ring-two"></div>
+        <div class="orb">
+          <div class="orb-shine"></div>
+          <div class="face">
+            <span class="eye"></span>
+            <span class="eye"></span>
+            <span class="mouth"></span>
+          </div>
+        </div>
+      </div>
+
+      <h1>ALYA</h1>
+      <p class="subtitle">PERSONAL AI ASSISTANT</p>
+      <p id="greeting">Merhaba. Ben ALYA. Sana nasıl yardımcı olabilirim?</p>
+    </section>
+
+    <section class="chat-area">
+      <div id="messages" class="messages"></div>
+
+      <div class="input-area">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="ALYA'ya bir şey sor..."
+          autocomplete="off"
+        >
+        <button id="sendButton">➤</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>ALYA AI 0.2</span>
+    <span>INTELLIGENCE • CONNECTION • FUTURE</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
